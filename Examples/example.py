@@ -1,6 +1,6 @@
 import ximu3csv
 
-device = ximu3csv.read("Logged Data")[0]
+device = ximu3csv.read()[0]
 
 print(type(device.command))
 

@@ -1,0 +1,4 @@
+numpy
+scipy
+ximu3
+tkinterdnd2
