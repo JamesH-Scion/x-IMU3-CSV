@@ -4,14 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ximu3csv"
-version = "1.0.4"
+version = "1.1.0"
 description = "x-IMU3 CSV"
 readme = { text = "See [github](https://github.com/xioTechnologies/x-IMU3-CSV) for documentation and examples.", content-type = "text/markdown" }
 authors = [{ name = "x-io Technologies Limited", email = "info@x-io.co.uk" }]
-license = { file = "LICENSE.md" }
+license = "MIT"
+license-files = ["LICENSE.md"]
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy"]
 
 [project.urls]
 Repository = "https://github.com/xioTechnologies/x-IMU3-CSV"
 
 [tool.setuptools]
-packages = ["ximu3csv"]
+packages = ["ximu3csv", "ximu3csv.post_processing"]
