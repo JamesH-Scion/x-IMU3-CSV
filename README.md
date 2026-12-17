@@ -13,6 +13,8 @@ This repository provides two things:
 - **A converter**, with a graphical window and a command line, that turns `.ximu3` files into CSV files.
 - **The `ximu3csv` Python package**, which reads converted data into NumPy arrays and provides common post-processing steps such as syncing, resampling, and orientation calculations.
 
+> **Fork notice:** This repository is a fork of [xioTechnologies/x-IMU3-CSV](https://github.com/xioTechnologies/x-IMU3-CSV), originally created by [x-IMU3 / X-IO Technologies](https://github.com/xioTechnologies). All credit for the original design and code goes to the original authors. The fork is maintained at [JamesH-Scion/x-IMU3-CSV](https://github.com/JamesH-Scion/x-IMU3-CSV). The badges above and the `ximu3csv` PyPI package refer to the original project.
+
 ## Contents
 
 - [Requirements](#requirements)
@@ -40,7 +42,7 @@ This repository provides two things:
 ### Converter
 
 1. Install [Python 3](https://www.python.org/downloads/). On the first screen of the Windows installer, tick **Add python.exe to PATH**.
-2. Download this repository: click **Code** > **Download ZIP** on GitHub and extract it, or run `git clone https://github.com/xioTechnologies/x-IMU3-CSV.git`.
+2. Download this repository: click **Code** > **Download ZIP** on GitHub and extract it, or run `git clone https://github.com/JamesH-Scion/x-IMU3-CSV.git`.
 3. Open a terminal in the `x-IMU3-CSV` folder and install the dependencies:
 
    ```
@@ -49,9 +51,15 @@ This repository provides two things:
 
 ### Python package
 
+Install directly from this fork:
+
 ```
-pip install ximu3csv
+pip install git+https://github.com/JamesH-Scion/x-IMU3-CSV.git
 ```
+
+Or, from a cloned copy of this repository, run `pip install .` in the `x-IMU3-CSV` folder.
+
+To install the original release from PyPI instead, run `pip install ximu3csv`.
 
 ## Converting recordings
 
